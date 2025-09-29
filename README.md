@@ -116,7 +116,7 @@ Hedef Değer: 1 , Tahminlediği Değer: 1
 Hedef Değer: 2 , Tahminlediği Değer: 2
 Hedef Değer: 2 , Tahminlediği Değer: 1
 ...
-Doğruluk: 85%
+Doğruluk: 100%
 
 Gönderdiğiniz sayı: 1
 Gönderdiğiniz sayı: 1
